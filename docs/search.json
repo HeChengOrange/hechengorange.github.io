@@ -1,0 +1,163 @@
+[
+  {
+    "objectID": "content/projects/entries/demo.html",
+    "href": "content/projects/entries/demo.html",
+    "title": "项目名称",
+    "section": "",
+    "text": "项目介绍写在这里。\nGitHub"
+  },
+  {
+    "objectID": "content/papers/labnotes/entries/template.html#方法概述",
+    "href": "content/papers/labnotes/entries/template.html#方法概述",
+    "title": "论文标题（阅读笔记）",
+    "section": "方法概述",
+    "text": "方法概述"
+  },
+  {
+    "objectID": "content/papers/labnotes/entries/template.html#关键实验",
+    "href": "content/papers/labnotes/entries/template.html#关键实验",
+    "title": "论文标题（阅读笔记）",
+    "section": "关键实验",
+    "text": "关键实验"
+  },
+  {
+    "objectID": "content/papers/labnotes/entries/template.html#个人理解",
+    "href": "content/papers/labnotes/entries/template.html#个人理解",
+    "title": "论文标题（阅读笔记）",
+    "section": "个人理解",
+    "text": "个人理解"
+  },
+  {
+    "objectID": "content/musings/entries/template.html",
+    "href": "content/musings/entries/template.html",
+    "title": "标题",
+    "section": "",
+    "text": "内容写在这里。"
+  },
+  {
+    "objectID": "content/blogs/entries/template.html",
+    "href": "content/blogs/entries/template.html",
+    "title": "文章标题",
+    "section": "",
+    "text": "正文内容写在这里。"
+  },
+  {
+    "objectID": "content/papers/reading/index.html",
+    "href": "content/papers/reading/index.html",
+    "title": "Paper Notes阅读笔记",
+    "section": "",
+    "text": "论文阅读笔记，包含深度学习、大模型、安全等方向的文献整理。\n\n\nReading notes on papers in deep learning, large models, security, and related fields.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n论文标题（阅读笔记）\n\n\n\nLLM\n\nPaper\n\n\n\n一句话摘要\n\n\n\n\n\nJan 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n论文标题（阅读笔记）\n\n\n\n方向\n\nPaper\n\n\n\n一句话摘要\n\n\n\n\n\nJan 1, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "content/papers/labnotes/index.html",
+    "href": "content/papers/labnotes/index.html",
+    "title": "个人研究相关论文",
+    "section": "",
+    "text": "个人研究相关论文阅读笔记\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n论文标题（阅读笔记）\n\n\n\n方向\n\nPaper\n\n\n\n一句话摘要\n\n\n\n\n\nJan 1, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "content/papers/deepseek/index.html",
+    "href": "content/papers/deepseek/index.html",
+    "title": "DeepSeek",
+    "section": "",
+    "text": "DeepSeek论文阅读笔记\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n论文标题（阅读笔记）\n\n\n\nLLM\n\nPaper\n\n\n\n一句话摘要\n\n\n\n\n\nJan 1, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "content/learning-notes/index.html",
+    "href": "content/learning-notes/index.html",
+    "title": "Learning Notes学习笔记",
+    "section": "",
+    "text": "课程学习笔记.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n笔记标题\n\n\n\n深度学习\n\n\n\n一句话摘要\n\n\n\n\n\nJan 1, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "content/blogs/index.html",
+    "href": "content/blogs/index.html",
+    "title": "Blogs博客",
+    "section": "",
+    "text": "Short essays, reviews, and research notes.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n文章标题\n\n\n\n分类1\n\n分类2\n\n\n\n一句话摘要\n\n\n\n\n\nJan 1, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "pages/index.html",
+    "href": "pages/index.html",
+    "title": "About Me关于我",
+    "section": "",
+    "text": "我是 aorangehc（He Cheng）\n\n\n欢迎联系：morange0205@gmail.com\n\n\n研究与工程方向\n\n\n\nGolang 后端开发\n\n\n大模型应用开发\n\n\nLLM 实现和部署\n\n\n联邦学习 / 网络安全\n\n\n\n技术栈\n\n\nGolang Python LLM 深度学习 联邦学习 RAG MindSpore 微服务\n\n\n\n\n教育经历\n\n\n\n2024 — 2027 硕士 · 网络空间安全 北京邮电大学\n\n\n2020 — 2024 学士 · 计算机科学与技术 北方工业大学\n\n\n\n工作经历\n\n\n\n2025.7 — 2025.10 大模型应用开发 · 长亭科技 参与RAG开发、多模态 RAG 拓展和 LLM API 项目优化\n\n\n2025.1 — 2025.7 科研实习 · 中科院软件所 经典 NLP 模型复现、优化、微调\n\n\n\n项目\n\n\n\n2025 demo demo GitHub · Blog\n\n\n\n\n\n\n\n\n\nI’m aorangehc (He Cheng)\n\n\nFeel free to reach out: morange0205@gmail.com\n\n\nResearch & Engineering\n\n\n\nGolang Backend Development\n\n\nLarge Model Application Dev\n\n\nLLM Implementation & Deployment\n\n\nFederated Learning / Security\n\n\n\nTech Stack\n\n\nGolang Python LLM Deep Learning Federated Learning RAG MindSpore Microservices\n\n\n\n\nEducation\n\n\n\n2024 — 2027 M.Sc. · Cyberspace Security Beijing University of Posts and Telecommunications\n\n\n2020 — 2024 B.Eng. · Computer Science and Technology North China University of Technology\n\n\n\nExperience\n\n\n\nAug — Oct 2025 Backend Dev Intern · Chaitin Technology Backend development, multimodal RAG expansion and project optimization\n\n\nJan — Jul 2025 Research Intern · ISCAS Classic NLP model reproduction and optimization under MindSpore framework\n\n\n\nProjects\n\n\n\n2025 demo demo GitHub · Blog"
+  },
+  {
+    "objectID": "content/learning-notes/deepL/index.html",
+    "href": "content/learning-notes/deepL/index.html",
+    "title": "深度学习学习笔记",
+    "section": "",
+    "text": "记录一下深度学习相关的学习笔记.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n笔记标题\n\n\n\n深度学习\n\n\n\n一句话摘要\n\n\n\n\n\nJan 1, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "content/musings/index.html",
+    "href": "content/musings/index.html",
+    "title": "Musings碎碎念",
+    "section": "",
+    "text": "日常随想、创作、小说、生活碎片。\n\n\nRandom thoughts, creative writing, fiction, and life fragments.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n标题\n\n\n\n随想\n\n\n\n一句话摘要\n\n\n\n\n\nJan 1, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "content/papers/index.html",
+    "href": "content/papers/index.html",
+    "title": "Paper&Report论文和技术报告",
+    "section": "",
+    "text": "记录论文和技术报告阅读\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n论文标题（阅读笔记）\n\n\n\nLLM\n\nPaper\n\n\n\n一句话摘要\n\n\n\n\n\nJan 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n论文标题（阅读笔记）\n\n\n\n方向\n\nPaper\n\n\n\n一句话摘要\n\n\n\n\n\nJan 1, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "content/papers/mywork/index.html",
+    "href": "content/papers/mywork/index.html",
+    "title": "My Work我的工作",
+    "section": "",
+    "text": "个人论文、研究报告和技术成果。\n\n\nPersonal papers, research reports, and technical work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n论文标题\n\n\n\n方向\n\n会议/期刊\n\n\n\n一句话摘要\n\n\n\n\n\nJan 1, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "content/projects/index.html",
+    "href": "content/projects/index.html",
+    "title": "Projects项目",
+    "section": "",
+    "text": "Project write-ups, demos, and technical summaries.\n\n\n\n\n\n\n\n\n\n\n\n\n项目名称\n\n\n\ndemo\n\n\n\n项目一句话介绍\n\n\n\n\n\n\nJan 1, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "content/papers/deepseek/entries/template.html#方法概述",
+    "href": "content/papers/deepseek/entries/template.html#方法概述",
+    "title": "论文标题（阅读笔记）",
+    "section": "方法概述",
+    "text": "方法概述"
+  },
+  {
+    "objectID": "content/papers/deepseek/entries/template.html#关键实验",
+    "href": "content/papers/deepseek/entries/template.html#关键实验",
+    "title": "论文标题（阅读笔记）",
+    "section": "关键实验",
+    "text": "关键实验"
+  },
+  {
+    "objectID": "content/papers/deepseek/entries/template.html#个人理解",
+    "href": "content/papers/deepseek/entries/template.html#个人理解",
+    "title": "论文标题（阅读笔记）",
+    "section": "个人理解",
+    "text": "个人理解"
+  },
+  {
+    "objectID": "content/papers/mywork/entries/template.html#方法",
+    "href": "content/papers/mywork/entries/template.html#方法",
+    "title": "论文标题",
+    "section": "方法",
+    "text": "方法"
+  },
+  {
+    "objectID": "content/papers/mywork/entries/template.html#实验",
+    "href": "content/papers/mywork/entries/template.html#实验",
+    "title": "论文标题",
+    "section": "实验",
+    "text": "实验"
+  },
+  {
+    "objectID": "content/papers/mywork/entries/template.html#结论",
+    "href": "content/papers/mywork/entries/template.html#结论",
+    "title": "论文标题",
+    "section": "结论",
+    "text": "结论"
+  }
+]

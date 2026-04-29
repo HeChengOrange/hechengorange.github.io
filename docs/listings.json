@@ -1,0 +1,64 @@
+[
+  {
+    "listing": "/content/papers/reading/index.html",
+    "items": [
+      "/content/papers/deepseek/entries/template.html",
+      "/content/papers/labnotes/entries/template.html"
+    ]
+  },
+  {
+    "listing": "/content/papers/labnotes/index.html",
+    "items": [
+      "/content/papers/labnotes/entries/template.html"
+    ]
+  },
+  {
+    "listing": "/content/papers/deepseek/index.html",
+    "items": [
+      "/content/papers/deepseek/entries/template.html"
+    ]
+  },
+  {
+    "listing": "/content/learning-notes/index.html",
+    "items": [
+      "/content/learning-notes/deepL/entries/template.html"
+    ]
+  },
+  {
+    "listing": "/content/blogs/index.html",
+    "items": [
+      "/content/blogs/entries/template.html"
+    ]
+  },
+  {
+    "listing": "/content/learning-notes/deepL/index.html",
+    "items": [
+      "/content/learning-notes/deepL/entries/template.html"
+    ]
+  },
+  {
+    "listing": "/content/musings/index.html",
+    "items": [
+      "/content/musings/entries/template.html"
+    ]
+  },
+  {
+    "listing": "/content/papers/index.html",
+    "items": [
+      "/content/papers/deepseek/entries/template.html",
+      "/content/papers/labnotes/entries/template.html"
+    ]
+  },
+  {
+    "listing": "/content/papers/mywork/index.html",
+    "items": [
+      "/content/papers/mywork/entries/template.html"
+    ]
+  },
+  {
+    "listing": "/content/projects/index.html",
+    "items": [
+      "/content/projects/entries/demo.html"
+    ]
+  }
+]
